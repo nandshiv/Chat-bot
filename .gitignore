@@ -1,0 +1,22 @@
+# Node dependencies
+node_modules/
+dist/
+.env
+
+# Python caching & environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# AI Models (very large weights files)
+model/
+
+# Local logs & progress databases
+data/training_progress.json
+data/training.log
+
+# System files
+.DS_Store
+Thumbs.db
